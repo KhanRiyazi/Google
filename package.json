@@ -12,7 +12,7 @@
   },
   "devDependencies": {
     "bootstrap": "5.3.3",
-    "jsdom": "^26.1.0"
+    "jsdom": "^31.0.1"
   },
   "engines": {
     "node": ">=20"
