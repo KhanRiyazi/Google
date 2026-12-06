@@ -1,0 +1,20 @@
+{
+  "name": "rizwan-promptshelf",
+  "version": "0.8.0",
+  "private": true,
+  "description": "Personal workspace for prompts, data and learning. One HTML file and a Google Sheet.",
+  "scripts": {
+    "check": "node scripts/check.js",
+    "smoke": "node scripts/smoke.js",
+    "test": "npm run check && npm run smoke",
+    "keywords": "node scripts/export-keywords.js",
+    "seo": "node scripts/build-seo.js _site"
+  },
+  "devDependencies": {
+    "bootstrap": "5.3.3",
+    "jsdom": "^26.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
